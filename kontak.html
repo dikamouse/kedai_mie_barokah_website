@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kedai Mie Barokah - Kuliner Mie berkualitas dengan cita rasa otentik yang pas di kantong mahasiswa. Bersih, cepat, dan bersahabat.">
+    <meta name="keywords" content="Mie Barokah, Mie Ayam Mahasiswa, Kuliner Murah, UMKM Kuliner">
+    <meta name="author" content="Kedai Mie Barokah">
+    <title>Hubungi Kami | Kedai Mie Barokah</title>
+    <!-- Link ke file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR UTAMA -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Mie<span>Barokah</span></a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" >Home</a></li>
+                <li><a href="tentang.html" >Tentang</a></li>
+                <li><a href="menu.html" >Menu</a></li>
+                <li><a href="kontak.html" class="active">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTACT PAGE -->
+    <main class="container" style="padding-top: 140px; padding-bottom: 80px;">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <p class="section-subtitle">Ajukan pertanyaan, pesan katering mahasiswa, atau berikan saran pengembangan</p>
+        
+        <div class="contact-wrapper">
+            <form action="#" method="POST" onsubmit="alert('Pesan Anda berhasil dikirim! (Simulasi Tugas Frontend)'); return false;">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" class="form-control" placeholder="Contoh: Muhamad Reza" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Mahasiswa / Umum</label>
+                    <input type="email" id="email" class="form-control" placeholder="username@kampus.ac.id" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subjek">Subjek Kepentingan</label>
+                    <select id="subjek" class="form-control" required>
+                        <option value="">-- Pilih Kepentingan --</option>
+                        <option value="katering">Pemesanan Acara Kampus / Ormawa</option>
+                        <option value="saran">Kritik & Saran Pelayanan</option>
+                        <option value="Kemitraan">Informasi Kerja Sama</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="pesan">Pesan Anda</label>
+                    <textarea id="pesan" class="form-control" placeholder="Tuliskan detail pesan Anda di sini..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Kirim Pesan Sekarang</button>
+            </form>
+        </div>
+    </main>
+
+
+    <!-- FOOTER LENGKAP -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>Mie<span>Barokah</span></h2>
+                <p>Pelopor kuliner mi higienis standar korporat dengan skema harga bersahabat bagi pejuang IPK tinggi.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Navigasi</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="tentang.html">Tentang Kami</a></li>
+                    <li><a href="menu.html">Menu Barokah</a></li>
+                    <li><a href="kontak.html">Hubungi Kami</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Operasional</h3>
+                <ul>
+                    <li><a href="#">Senin - Sabtu</a></li>
+                    <li><a href="#">10.00 - 22.00 WIB</a></li>
+                    <li><a href="#" style="color: var(--primary-color); font-weight: bold;">Minggu Libur</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kedai Mie Barokah. All Rights Reserved. Designed for Academic Launch.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
